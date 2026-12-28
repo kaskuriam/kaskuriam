@@ -1,20 +1,26 @@
-<h1>Hi, I´m Alan!</h1> 
-<ul>
-  <li>🌱 I’m currently learning JavaScript and Back End</li>
-  <li>💙 I love Web Development, especially for Front End</li>
-  <li>📚 Studying analysis and systems development at Uninter Rio de Janeiro</li>
-  <li>🐶🐱 I love animals</li>
-</ul>
+# Alan França
 
-<div style="display inline-block"><br>
-    <img align="center" alt="AF-JS" height="30" width="40" src= "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="AF-JS" height="30" width="40" src= "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-    <img align="center" alt="AF-JS" height="30" width="40" src= "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="AF-JS" height="30" width="40" src= "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
+**Processos, finanças e IA aplicada.** Rio de Janeiro, Brasil.
 
-<div style="display inline-block"><br>
-  <a href="www.linkedin.com/in/alanfrança02252000" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" 
-     target="_blank"></a>
-</div>
+Venho da operação financeira (contas a pagar, contas a receber e faturamento) e construo os sistemas que ela precisa: integração com ERP, portais internos e agentes de IA.
 
+## O que eu faço
+- **Processos:** mapear a rotina, achar o retrabalho e automatizar.
+- **Sistemas financeiros:** portais web integrados ao ERP Omie.
+- **IA aplicada:** agentes com memória, skills e conectores (Claude, MCP).
+
+## O que já construí
+| Projeto | Resumo | Stack |
+|---|---|---|
+| Portal financeiro corporativo | rotina financeira integrada ao ERP, usado pela operação (código privado) | TypeScript, Next.js, React, Drizzle, PostgreSQL (Neon), Tailwind |
+| Sistema de agentes | orquestração, memória e skills (código privado) | Claude Code, Markdown, Python |
+| Laboratório: assistente financeiro | protótipo para aprender banco de dados serverless e a plataforma Cloudflare | JavaScript, Cloudflare Workers, Neon |
+
+## Aprendendo agora
+**Desenvolvimento de jogos com IA:** protótipos e agentes especialistas para narrativa e criação.
+
+## Stack
+TypeScript · JavaScript · React · Next.js · Node.js · PostgreSQL · Cloudflare · Vercel · Git
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/alanfran%C3%A7a02/)
